@@ -1,9 +1,13 @@
 import random
 while True:
-         number = random.randint(1, 10)
+         difficulty = input("Выбери сложность: легко или сложно: ").lower()
+         if difficulty == "сложно":
+                 number = random.randint(1, 20)
+         else:
+                 number = random.randint(1, 10)
          attempts = 0
          while attempts < 5:
-                 user_number = int(input("Введите число от 1 до 10: "))
+                 user_number = int(input("Введите число: "))
                  attempts +=1
                  if user_number < number:
                          print("Загаданное число больше")
