@@ -1,0 +1,21 @@
+import random
+while True:
+         number = random.randint(1, 10)
+         attempts = 0
+         while attempts < 5:
+                 user_number = int(input("Введите число от 1 до 10: "))
+                 attempts +=1
+                 if user_number < number:
+                         print("Загаданное число больше")
+                 elif user_number > number:
+                         print("Загаданное число меньше")
+                 if user_number == number:
+                         print("Ты угадал!")
+                         break
+         if user_number != number:
+                 print(f"Попытки закончились! Загаданное число: {number}")
+         answer = input("Хочешь сыграть ещё раз? ").lower()
+         if answer == "нет":
+                 print("Спасибо за игру!")
+                 break
+
